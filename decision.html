@@ -57,4 +57,165 @@ footer{background:#1c2530;color:#eee;padding:34px 22px}footer>div{max-width:1040
 </main>
 <footer><div><strong>AI 酋长 Andy · 星觉科技</strong><p><button class="btn" type="button" id="copyWechat">复制微信 AIPMAndy</button> <span id="copyState" role="status" aria-live="polite"></span> · 免费内容不要求加微信。</p><p><a href="https://metaver.vip/" rel="noopener noreferrer" target="_blank">个人官网</a><a href="https://www.a6no1.cn/" rel="noopener noreferrer" target="_blank">公司官网</a><a href="https://metaver.vip/services" rel="noopener noreferrer" target="_blank">咨询与陪跑</a><a href="pdf/intj-growth-guide-guide.pdf">45 页 PDF</a></p></div></footer>
 <script defer src="decision.js"></script>
+<script>
+// Keep the original exercises and storage formats. Localize controls, never free text entered by readers.
+(() => {
+  const params = new URLSearchParams(location.search);
+  let lang = params.get('lang');
+  if (!lang) {
+    try { lang = localStorage.getItem('freekit.career.language'); } catch {}
+  }
+  if (lang ? lang !== 'en' : /^zh/i.test(navigator.language)) return;
+  document.documentElement.lang='en';
+  document.title = "Decision worksheet · Andy";
+  const terms = {
+    "跳到决策表": "Skip to decision form",
+    "站点导航": "Navigation",
+    "作品图鉴": "Back to library",
+    "完整解读": "Guide (Chinese)",
+    "7/30 天计划": "7 / 30 days",
+    "45 页 PDF": "PDF · 45 pages",
+    "先找反证，": "Test your assumptions ",
+    "再做决定。": "before you decide.",
+    "当两个选择都合理，别让 INTJ 等人格标签代替事实。把标准、证据和反例写下来，评分只是你自己的偏好记录，不是成功概率，也不是任何人该选什么的判断。": "Compare the options against evidence and counterexamples. A personality label cannot choose for you. Scores reflect your priorities and do not predict success.",
+    "免费 · 无账号 · 无服务器传输 · 最近页面更新：2026-11-23": "Free. No account or server upload. Updated 23 November 2026.",
+    "01 / 写下真实问题": "01 / Define the decision",
+    "这次具体要决定什么？": "What decision do you need to make?",
+    "例如：是否接受新的岗位机会？": "Should I take a new role?",
+    "写可观察、可在一定期限内验证的问题，不录入客户机密或身份证号。": "Make it observable and time-bound. Omit private client information and identifiers.",
+    "方案 A": "Option A",
+    "例如：维持当前岗位": "Stay in my current role",
+    "方案 B": "Option B",
+    "例如：转到新团队": "Join a new team",
+    "依据链接（可选）": "Evidence link (optional)",
+    "只允许 HTTPS。链接是你自己提供的依据，不代表本站已核实内容。": "Use HTTPS. You are responsible for checking your source.",
+    "什么证据会推翻你当前的判断？": "What evidence would change your mind?",
+    "至少写一条可被检验的反例": "Write one testable counterexample",
+    "下一步最小、可逆的验证动作": "Smallest reversible test",
+    "例如：分别与两位在岗成员核对职责，记录差异": "Ask two team members about the role and compare their answers.",
+    "02 / 给两个方案分别赋分": "02 / Score both options",
+    "0–5 分，分数越高表示越符合你自己的标准；权重 1–3 倍。必须自行填写全部十项分数。成本和风险项请按“越可承受/越可逆，得分越高”评分。": "Fill all ten scores from 0 to 5. Higher means a better fit. Give each criterion a weight from 1 to 3. Give higher scores to manageable costs and reversible risks.",
+    "判断维度": "Criterion",
+    "权重": "Weight",
+    "计算透明比较结果": "Compare scores",
+    "保存本机记录": "Save on this device",
+    "清空本次输入": "Clear form",
+    "比较结果": "Comparison",
+    "03 / 本机决策档案": "03 / Saved decisions",
+    "最多保存 30 条。你能随时删除或导出 CSV；数据只存储在当前浏览器，清除网站数据后无法恢复。关闭页面不自动上传。": "Up to 30 records in this browser. Export a backup before clearing site data. Records are never uploaded.",
+    "导出记录 CSV": "Export CSV",
+    "确认后清空全部": "Clear all with confirmation",
+    "使用边界与复核来源": "Limits and references",
+    "这是一套主观多标准比较方法：按你设定的权重与分数计算加权比例。它不提供科学人格测评、录用/收入预测或医疗、法律、金融意见。评分接近时不要强行选择，先执行你写下的最小验证动作。": "Weighted scores capture subjective preferences. They cannot diagnose, predict career outcomes or replace professional advice. If scores are close, run your test first.",
+    "方法说明：": "Method · ",
+    "项目来源与局限": "Sources and limitations",
+    "开放源代码与变更记录": "Code and changes",
+    "。页面作者：AI 酋长 Andy；修改于 2026-11-23。外链须自行核对发布日期与适用情况。": ". Andy · 23 November 2026. Check dates and applicability of linked sources.",
+    "AI 酋长 Andy · 星觉科技": "Andy · 星觉科技",
+    "复制微信 AIPMAndy": "Copy WeChat ID AIPMAndy",
+    "· 免费内容不要求加微信。": "· No contact required.",
+    "个人官网": "Personal site",
+    "公司官网": "Company site",
+    "咨询与陪跑": "Consulting",
+    "每个评分需填写 0–5 的整数，权重为 1–3": "Use a whole number from 0 to 5 for every score and a weight from 1 to 3.",
+    "依据只允许 HTTPS 地址": "Use an HTTPS link for evidence.",
+    "已计算：所有分数均来自你的输入，尚未保存。": "Calculated from your ratings. Save to keep this comparison.",
+    "本次输入已清空，历史记录未删除。": "Inputs cleared. Saved decisions are unchanged.",
+    "请先完成计算": "Calculate a comparison first.",
+    "已达到 30 条上限，请先导出并删除旧记录。": "Limit of 30 reached. Back up your records before removing any.",
+    "已保存到当前浏览器。": "Saved in this browser.",
+    "本机存储不可用，请使用 CSV 导出；未保存成功。": "Not saved. Browser storage is unavailable. Copy this comparison before leaving.",
+    "暂无本机记录": "No decisions saved yet.",
+    "删除": "Remove",
+    "已删除一条本机记录": "Decision removed.",
+    "删除失败：浏览器存储不可用": "Could not remove the record. Storage is unavailable.",
+    "暂无记录可以导出": "No records to export.",
+    "已发起 CSV 下载，请自行妥善保管。": "CSV download started. Keep it private.",
+    "全部本机记录已清空": "Saved decisions cleared.",
+    "清空失败：浏览器存储不可用": "Could not clear records. Storage is unavailable.",
+    "已复制微信号": "WeChat ID copied.",
+    "自动复制失败，请手动复制 AIPMAndy": "Select and copy AIPMAndy manually.",
+    "差距小于 5 分：目前视作难以区分。先补反证，再决定。": "Less than five points apart. Look for counterexamples before deciding.",
+    "现实可行性": "Feasibility",
+    "现实可行性权重": "Feasibility weight",
+    "现实可行性方案A评分": "Feasibility, score A",
+    "现实可行性方案B评分": "Feasibility, score B",
+    "长期价值": "Long-term value",
+    "长期价值权重": "Long-term value weight",
+    "长期价值方案A评分": "Long-term value, score A",
+    "长期价值方案B评分": "Long-term value, score B",
+    "资源与时间可承受度": "Time and cost",
+    "资源与时间可承受度权重": "Time and cost weight",
+    "资源与时间可承受度方案A评分": "Time and cost, score A",
+    "资源与时间可承受度方案B评分": "Time and cost, score B",
+    "风险可控 / 可逆性": "Reversibility",
+    "风险可控 / 可逆性权重": "Reversibility weight",
+    "风险可控 / 可逆性方案A评分": "Reversibility, score A",
+    "风险可控 / 可逆性方案B评分": "Reversibility, score B",
+    "已有证据的可信度": "Evidence quality",
+    "已有证据的可信度权重": "Evidence quality weight",
+    "已有证据的可信度方案A评分": "Evidence quality, score A",
+    "已有证据的可信度方案B评分": "Evidence quality, score B"
+};
+  const translate = text => {
+    const key = text.trim();
+    if(Object.prototype.hasOwnProperty.call(terms,key)) return text.replace(key,()=>terms[key]);
+    return text
+      .replace(/^(\d+ \/ \d+) 条（最多 100 条）$/, '$1 entries (limit 100)')
+      .replace(/^(\d+ \/ \d+) (已完成|完成)$/, '$1 done')
+      .replace(/ \/ 小时$/, ' per hour')
+      .replace(/^持续年度税前现金差额：/m, 'Annual change before tax  ')
+      .replace(/^第一个12个月相对留任的税前净差额：/m, 'Change in the first year  ')
+      .replace(/^空窗损失与一次性成本减去签约金：/m, 'Lost income and costs less bonus  ')
+      .replace(/^入职后回本周期：(\d+) 个月（整数向上取整）/m, 'Break-even after starting  $1 months (rounded up)')
+      .replace(/持续年度增量不为正，按此假设无法靠现金差额收回成本/g, 'With no positive increase, these costs cannot be recovered.');
+  };
+  function textNode(node) {
+    const el = node.parentElement;
+    if (!el || el.closest('script,style,textarea,svg,[contenteditable],#entries h3,#entries dd:not(:has(a)),#records .record div,#result strong')) return;
+    if (el.closest('#entries article') && !el.matches('button,a,dt')) return;
+    if (document.getElementById('decisionForm') && el.closest('#result')) return;
+    const translated=translate(node.data);
+    if (translated!==node.data) node.data=translated;
+  }
+  function localize(node) {
+    if (node.nodeType===Node.TEXT_NODE) return textNode(node);
+    if (node.nodeType!==Node.ELEMENT_NODE) return;
+    const walker=document.createTreeWalker(node,NodeFilter.SHOW_TEXT);
+    while (walker.nextNode()) textNode(walker.currentNode);
+    for (const el of [node,...node.querySelectorAll('[aria-label],[placeholder],[title]')]) {
+      if (el.closest('#records,#entries')) continue;
+      for (const attr of ['aria-label','placeholder','title']) {
+        const value=el.getAttribute(attr);
+        if (value) el.setAttribute(attr,translate(value));
+      }
+    }
+  }
+  localize(document.body);
+  new MutationObserver(records=>{
+    for(const r of records) {
+      if(r.type==='characterData') textNode(r.target);
+      else r.addedNodes.forEach(localize);
+    }
+  }).observe(document.body,{childList:true,subtree:true,characterData:true});
+  document.querySelectorAll('a[href]').forEach(a=>{
+    const ref=a.getAttribute('href');
+    if (/^(?:\.\/(?:index\.html)?|index\.html)(#.*)?$/.test(ref)) {
+      const back=new URL('index.html',location.href);
+      back.searchParams.set('lang','en');
+      const topic=params.get('topic');
+      if (topic && /^[a-z0-9-]{1,32}$/.test(topic)) back.searchParams.set('topic',topic);
+      back.hash=a.hash;
+      a.href=back.href;
+    } else if (/^(?:decision|plan)\.html(#.*)?$/.test(ref)) {
+      const path=new URL(a.href);path.searchParams.set('lang','en');a.href=path.href;
+    } else if (/^(?!https?:)[^?#]*\.(?:html|md|pdf)(#.*)?$/.test(ref)) {
+      a.target='_blank';
+      a.rel='noopener';
+      a.title='Original in Chinese · Close the new tab to return';
+    }
+  });
+})();
+
+</script>
 </body></html>
