@@ -8,12 +8,12 @@
 **45 页 · A5 手机阅读版 · 可点击目录 · 0.70 MB**  
 整理日期：2026-11-13。包含完整实操正文、案例、模板与原始来源；平台规则与价格沿用原资料的核查日期。
 
-**作者与服务（广告）**：AI 酋长 Andy · 个人微信 **AIPMAndy** · [个人官网](https://metaver.vip/) · [公司官网](https://www.a6no1.cn/)。免费教程可直接使用，咨询与合作自愿选择。
+**作者与服务（广告）**：AI酋长Andy · 个人微信 **AIPMAndy** · [个人官网](https://metaver.vip/) · [公司官网](https://www.a6no1.cn/)。免费教程可直接使用，咨询与合作自愿选择。
 <!-- andy-pdf-edition:end -->
 
 > 41 部电影、电视剧、书籍与纪录片，六条成长路线。看完就能练，读完就能用。
 
-**INTJ 适合看哪些书、电影和纪录片？** 这份由 AI 酋长 Andy 整理的免费开源图鉴收录 41 部电影、电视剧、书籍与纪录片，分六条成长路线，每部都配一个看完就能做的练习。
+**INTJ 适合看哪些书、电影和纪录片？** 这份由 AI酋长Andy 整理的免费开源图鉴收录 41 部电影、电视剧、书籍与纪录片，分六条成长路线，每部都配一个看完就能做的练习。
 
 
 [![Deploy](https://github.com/AIPMAndy/intj-growth-guide/actions/workflows/deploy-pages.yml/badge.svg)](https://github.com/AIPMAndy/intj-growth-guide/actions/workflows/deploy-pages.yml)
@@ -21,7 +21,7 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-c39a63.svg)](LICENSE)
 [![Static site](https://img.shields.io/badge/stack-HTML%20%2F%20CSS%20%2F%20JS-101b27.svg)](#技术选择)
 
-**作者 AI 酋长 Andy** · [个人网站](https://metaver.vip/) · [职业咨询与 AI 成长陪跑](https://metaver.vip/services) · 微信 `AIPMAndy`
+**作者 AI酋长Andy** · [个人网站](https://metaver.vip/) · [职业咨询与 AI 成长陪跑](https://metaver.vip/services) · 微信 `AIPMAndy`
 
 ![INTJ 成长必看书影音图鉴](assets/social-preview.png)
 
@@ -178,7 +178,7 @@ INTJ 在这里只是组织阅读主题的标签。MBTI 类型不能可靠地预�
 
 ---
 
-**AI 酋长 Andy** · [metaver.vip](https://metaver.vip/) · 微信 `AIPMAndy`
+**AI酋长Andy** · [metaver.vip](https://metaver.vip/) · 微信 `AIPMAndy`
 
 ---
 
@@ -190,7 +190,7 @@ their respective owners and are not licensed by this project.
 <!-- andy-author-card:start -->
 ## 作者 / About the author
 
-**AI 酋长 Andy（Andy Liu，GitHub/X @AIPMAndy）**：前腾讯/百度 AI 产品专家，大模型独角兽前 VP，现专注 AI + 产品方法论创业。
+**AI酋长Andy（Andy Liu，GitHub/X @AIPMAndy）**：前腾讯/百度 AI 产品专家，大模型独角兽前 VP，现专注 AI + 产品方法论创业。
 
 微信 `AIPMAndy`（备注「INTJ 成长」） · [X @AIPMAndy](https://x.com/AIPMAndy) · [Telegram @AIPMAndy](https://t.me/AIPMAndy) · [个人官网 metaver.vip](https://metaver.vip/)
 
