@@ -74,6 +74,7 @@ def structured_data(items: list[dict]) -> dict:
 
 def render_index(items: list[dict]) -> str:
     template = (ROOT / "site/template.html").read_text(encoding="utf-8")
+    template = template.replace('<meta name="robots" content="noindex,follow" data-template-only>\n', "", 1)
     css = (ROOT / "site/style.css").read_text(encoding="utf-8")
     js = (ROOT / "site/app.js").read_text(encoding="utf-8")
 
@@ -83,7 +84,7 @@ def render_index(items: list[dict]) -> str:
 
     return (
         template.replace("/*__STYLE__*/", css)
-        .replace("/*__JSONLD__*/", json_for_script(structured_data(items)))
+        .replace("<!--/*__JSONLD__*/-->", '<script type="application/ld+json">' + json_for_script(structured_data(items)) + '</script>')
         .replace("/*__CATALOG__*/", json_for_script(items))
         .replace("/*__APPLICATION__*/", js)
     )

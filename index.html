@@ -261,6 +261,76 @@ html:lang(en) .work-original{display:none}
  #catalogGrid .work-card-bottom button{white-space:normal;padding:8px 5px}
 }
 }
+/* A single fold-out exercise uses the palette and grid of this guide. */
+#practice-note{display:block;width:100%;max-width:none;box-sizing:border-box;margin:0 auto;padding:0 max(5.5%,calc((100% - var(--reading))/2));color:var(--pen);background:var(--sheet);font:inherit;font-size:16px;line-height:1.55;letter-spacing:normal;border:0;border-top:1px solid var(--rule);box-shadow:none;scroll-margin-top:86px;border-radius:0;overflow-wrap:anywhere}
+#practice-note[hidden],#practice-note [hidden]{display:none}
+#practice-note :is(svg,button,input,textarea,select){box-sizing:border-box}
+#practice-note summary{display:flex;gap:16px;align-items:center;margin:0;padding:19px 0;font-size:16px;color:var(--pen);cursor:pointer;list-style:none;background:none;text-align:left;min-height:48px}
+#practice-note summary::-webkit-details-marker{display:none}
+#practice-note svg{flex:none;color:var(--spot)}
+#practice-note summary>span{min-width:0}
+#practice-note summary strong{display:block;font-size:clamp(17px,1.45vw,21px);font-weight:680;letter-spacing:-.018em;color:var(--pen);line-height:1.35}
+#practice-note summary small{display:block;margin-top:4px;font-size:14px;line-height:1.45;color:var(--soft)}
+#practice-note .practice-toggle{margin-left:auto;color:var(--spot);font:400 27px/1 system-ui;flex:none;width:34px;text-align:center}
+#practice-note .practice-toggle:after{content:"+"}
+#practice-note[open] .practice-toggle:after{content:"−"}
+#practice-note summary:hover strong,#practice-note a:hover{text-decoration:underline;text-underline-offset:4px}
+#practice-note .practice-grid,#practice-note .practice-request{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(20px,5vw,64px);padding:10px 0}
+#practice-note .practice-fields,#practice-note .practice-request>div{min-width:0}
+#practice-note p{color:var(--soft);margin:10px 0 0;font-size:14px;line-height:1.6;letter-spacing:0;max-width:none}
+#practice-note #practice-arrival{border-left:3px solid var(--spot);padding:6px 12px;margin:0 0 16px;color:var(--pen)}
+#practice-note label{display:block;font-size:15px;font-weight:620;color:var(--pen);margin:0 0 7px;line-height:1.55}
+#practice-note textarea+label{margin-top:17px}
+#practice-note :is(textarea,select){display:block;background:var(--sheet);border:1px solid var(--soft);font:inherit;font-size:16px;line-height:1.45;min-height:46px;padding:11px 13px;border-radius:7px;width:100%;max-width:100%;min-width:0;color:var(--pen);resize:vertical;margin:0;scroll-margin-block:104px}
+#practice-note option{color:var(--pen);background:var(--sheet)}
+#practice-note :is(textarea,select)[aria-invalid=true]{box-shadow:0 0 0 2px var(--spot)}
+#practice-note :is(button,select,a,summary,textarea):focus-visible{outline:3px solid var(--spot);outline-offset:4px}
+#practice-note .practice-output{display:flex;flex-direction:column;min-width:0;align-self:stretch;padding:clamp(18px,2.2vw,32px);background:color-mix(in srgb,var(--spot) 6%,var(--sheet));color:var(--pen);border:1px solid var(--rule);border-top:3px solid var(--spot);border-radius:3px 3px 10px 10px}
+#practice-note .practice-stamp{display:flex;gap:10px;justify-content:space-between;align-items:baseline;padding-bottom:13px;border-bottom:1px dashed var(--rule);color:var(--spot);font-size:15px;font-weight:660;line-height:1.4}
+#practice-note #note-state{flex:0 1 auto;text-align:end;min-width:64px;font-size:13px;color:var(--soft);font-weight:500}
+#practice-note #note-preview{white-space:pre-wrap;overflow-wrap:anywhere;color:var(--pen);font-size:17px;line-height:1.65;margin:18px 0 22px;text-align:start;flex:1}
+#practice-note .practice-actions,#practice-note .practice-share{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+#practice-note :is(button,a){display:inline-flex;align-items:center;gap:8px;justify-content:center;min-height:46px;color:var(--spot);border:1px solid currentColor;font:inherit;font-size:15px;font-weight:630;border-radius:7px;line-height:1.35;cursor:pointer;padding:10px 17px;white-space:normal;max-width:100%;width:auto;margin:0;text-decoration:none;background:transparent;box-shadow:none;transform:none}
+#practice-note :is(#note-copy,#note-pitch){color:var(--on-spot);background:var(--spot);border-color:var(--spot)}
+#practice-note :is(a,#note-share){border:0;padding-inline:0;text-decoration:underline;text-underline-offset:4px}
+#practice-note .practice-share{gap:6px 22px;margin:0 0 8px}
+#practice-note .practice-share p{margin:0}
+#practice-note [role=status]{min-height:1.6em;font-size:15px;margin:2px 0 0;color:var(--pen);font-weight:520}
+#practice-note #note-consult{border:0;border-top:1px solid var(--rule);box-shadow:none;border-radius:0;background:transparent;overflow:visible;padding:0;margin:0}
+#practice-note #note-consult summary{color:var(--soft);font-size:15px;font-weight:580;padding:16px 0;justify-content:space-between}
+#practice-note #note-consult summary:after{content:"+";color:var(--spot);font-size:21px}
+#practice-note #note-consult[open] summary:after{content:"−"}
+#practice-note #note-scope{font-size:17px;color:var(--pen);margin-top:0}
+#practice-note #note-boundary{margin-bottom:14px}
+#practice-note #note-response{margin:10px 0 18px}
+@media(max-width:760px){
+ #practice-note{padding-inline:18px}
+ #practice-note .practice-grid,#practice-note .practice-request{grid-template-columns:minmax(0,1fr);gap:18px}
+ #practice-note summary{gap:11px;padding-block:16px}
+ #practice-note summary strong{font-size:16px}
+ #practice-note .practice-toggle{width:22px}
+ #practice-note .practice-actions button{padding:10px 13px;flex:1 0 auto}
+ #practice-note .practice-share{padding-bottom:12px;gap:0}
+ #practice-note #note-preview{font-size:16px}
+}
+@media(pointer:coarse){#practice-note button{min-height:48px}}
+@media print{#practice-note :is(button,.practice-share,#note-consult,.practice-fields,[role=status],summary){display:none}#practice-note .practice-grid{display:block}}
+
+@media(scripting:none){#practice-note{display:none}}
+
+#practice-note .practice-output{border-radius:19px;background-image:radial-gradient(ellipse at top right,#2e456022,transparent 65%)}
+
+/* Worked example. Keep the answer and citations readable without JavaScript. */
+#task-example{background:var(--sheet);color:var(--pen);font:normal 16px/1.65 "Avenir Next","PingFang SC","Helvetica Neue",Arial,sans-serif;padding:clamp(24px,3vw,44px) 0;scroll-margin-top:84px;border-bottom:1px solid var(--rule);text-align:left;overflow-wrap:anywhere}
+#task-example .answer-inner{width:min(var(--reading),89%);margin-inline:auto;display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:clamp(18px,4vw,60px);align-items:start}
+#task-example h2{font-family:inherit;font-weight:650;font-size:clamp(1.18rem,2vw,1.5rem);line-height:1.4;color:inherit;letter-spacing:normal;margin:0;text-wrap:pretty}
+#task-example p{margin:9px 0 0;max-width:75ch;line-height:1.65;font-size:1rem;color:inherit}
+#task-example .answer-extra{font-size:0.94rem;color:var(--soft)}
+#task-example .answer-links{display:flex;align-items:center;gap:0 1.1rem;flex-wrap:wrap}
+#task-example a{color:var(--spot);display:inline-flex;align-items:center;min-height:44px;padding:0;line-height:1.5;font-size:0.94rem;font-weight:600;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere}
+#task-example a:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+#task-example .answer-links strong{display:block;width:100%;font-size:.83rem;margin:0}
+@media(max-width:750px){#task-example .answer-inner{grid-template-columns:1fr;gap:10px}#task-example .answer-links{border-top:1px solid var(--rule);padding-top:14px}}
 </style></head>
 <body>
 <div id="top"></div>
@@ -277,6 +347,62 @@ html:lang(en) .work-original{display:none}
 </div></header>
 <main id="main">
 <section id="lead" tabindex="-1"><div class="bound spread"><div class="intro-copy"><p class="rubric">INTJ &nbsp; / &nbsp; <span data-en="GROWTH ATLAS">成长图鉴</span></p><h1><span data-en="Pick a skill.">想练哪种能力？</span></h1><div class="count-line"><span id="statTotal">41</span> <span data-en="works, six paths. Choose a topic to try a short exercise.">部书影音，六条路线。选个主题，试一道练习。</span></div><div class="focus" aria-live="polite"><div data-panel ><p class="mono" data-en="01   /   DECISIONS">01   /   决策判断</p><h2 data-en="12 Angry Men">十二怒汉</h2><p class="challenge" data-en="Write down one fact that could change your mind.">写下一条足以让你改变主意的反证。</p><div class="links-row"><button class="pill-go" type="button" data-detail="film-12angry"><span data-en="Explore this pick">打开这部作品</span><svg aria-hidden="true" class="next-arrow" viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" fill="none"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></button><button class="under" type="button" data-route="决策判断"><span data-en="See this topic">同主题作品</span></button></div></div><div data-panel hidden><p class="mono" data-en="02   /   SYSTEMS">02   /   系统思维</p><h2 data-en="Thinking in Systems">系统之美</h2><p class="challenge" data-en="Draw a loop in which attempts to fix a problem make it worse. Mark the delay.">画出一个越补救越恶化的循环，标出延迟。</p><div class="links-row"><button class="pill-go" type="button" data-detail="book-systems"><span data-en="Explore this pick">打开这部作品</span><svg aria-hidden="true" class="next-arrow" viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" fill="none"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></button><button class="under" type="button" data-route="系统思维"><span data-en="See this topic">同主题作品</span></button></div></div><div data-panel hidden><p class="mono" data-en="03   /   BUSINESS">03   /   职业与商业</p><h2 data-en="The Mom Test">妈妈测试</h2><p class="challenge" data-en="Replace a leading question with one about the last time someone acted.">把一个诱导式问题改成对最近一次行为的追问。</p><div class="links-row"><button class="pill-go" type="button" data-detail="book-mom"><span data-en="Explore this pick">打开这部作品</span><svg aria-hidden="true" class="next-arrow" viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" fill="none"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></button><button class="under" type="button" data-route="职业与商业"><span data-en="See this topic">同主题作品</span></button></div></div><div data-panel hidden><p class="mono" data-en="04   /   PEOPLE">04   /   沟通与关系</p><h2 data-en="Nonviolent Communication">非暴力沟通</h2><p class="challenge" data-en="Turn an accusation into an observation and one specific request.">把一句指责改成观察，再加一个具体请求。</p><div class="links-row"><button class="pill-go" type="button" data-detail="book-nvc"><span data-en="Explore this pick">打开这部作品</span><svg aria-hidden="true" class="next-arrow" viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" fill="none"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></button><button class="under" type="button" data-route="沟通与关系"><span data-en="See this topic">同主题作品</span></button></div></div><div data-panel hidden><p class="mono" data-en="05   /   EMOTIONS">05   /   情绪与自洽</p><h2 data-en="The Queen&#x27;s Gambit">后翼弃兵</h2><p class="challenge" data-en="Recall a setback. Write the outcome and your judgment of yourself separately.">回想一次失利，把结果和自我评价分开写。</p><div class="links-row"><button class="pill-go" type="button" data-detail="series-queen"><span data-en="Explore this pick">打开这部作品</span><svg aria-hidden="true" class="next-arrow" viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" fill="none"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></button><button class="under" type="button" data-route="情绪与自洽"><span data-en="See this topic">同主题作品</span></button></div></div><div data-panel hidden><p class="mono" data-en="06   /   PRACTICE">06   /   执行与成长</p><h2 data-en="The Martian">火星救援</h2><p class="challenge" data-en="Turn your hardest goal into one small step you can test today.">把最难的目标拆出今天能验证的一小步。</p><div class="links-row"><button class="pill-go" type="button" data-detail="film-martian"><span data-en="Explore this pick">打开这部作品</span><svg aria-hidden="true" class="next-arrow" viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" fill="none"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></button><button class="under" type="button" data-route="执行与成长"><span data-en="See this topic">同主题作品</span></button></div></div></div></div><div class="map" role="group" aria-label="选择你想练习的能力" data-label-en="Choose a skill"><svg class="sky" aria-hidden="true" viewBox="0 0 520 460" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="332" cy="261" r="1.4" fill="#a7c9fc" opacity=".6"/><circle cx="9" cy="136" r="0.5" fill="#a7c9fc" opacity=".6"/><circle cx="205" cy="135" r="0.5" fill="#a7c9fc" opacity=".6"/><circle cx="205" cy="263" r="0.5" fill="#a7c9fc" opacity=".6"/><circle cx="199" cy="259" r="0.5" fill="#a7c9fc" opacity=".6"/><circle cx="375" cy="418" r="0.7" fill="#a7c9fc" opacity=".6"/><circle cx="134" cy="179" r="1.4" fill="#a7c9fc" opacity=".6"/><circle cx="171" cy="19" r="0.7" fill="#a7c9fc" opacity=".6"/><circle cx="32" cy="199" r="1.4" fill="#a7c9fc" opacity=".6"/><circle cx="195" cy="77" r="0.7" fill="#a7c9fc" opacity=".6"/><circle cx="448" cy="229" r="0.5" fill="#a7c9fc" opacity=".6"/><circle cx="22" cy="128" r="1.4" fill="#a7c9fc" opacity=".6"/><circle cx="152" cy="80" r="0.5" fill="#a7c9fc" opacity=".6"/><circle cx="364" cy="153" r="1.4" fill="#a7c9fc" opacity=".6"/><circle cx="18" cy="129" r="0.7" fill="#a7c9fc" opacity=".6"/><circle cx="214" cy="202" r="0.5" fill="#a7c9fc" opacity=".6"/><circle cx="71" cy="50" r="0.5" fill="#a7c9fc" opacity=".6"/><circle cx="101" cy="152" r="0.5" fill="#a7c9fc" opacity=".6"/><circle cx="426" cy="245" r="0.7" fill="#a7c9fc" opacity=".6"/><circle cx="367" cy="152" r="0.5" fill="#a7c9fc" opacity=".6"/><circle cx="210" cy="156" r="1.4" fill="#a7c9fc" opacity=".6"/><circle cx="222" cy="83" r="1.4" fill="#a7c9fc" opacity=".6"/><circle cx="452" cy="244" r="1.4" fill="#a7c9fc" opacity=".6"/><circle cx="329" cy="134" r="0.5" fill="#a7c9fc" opacity=".6"/><circle cx="265" cy="360" r="1.4" fill="#a7c9fc" opacity=".6"/><circle cx="26" cy="18" r="0.5" fill="#a7c9fc" opacity=".6"/><circle cx="227" cy="242" r="0.7" fill="#a7c9fc" opacity=".6"/><circle cx="517" cy="419" r="1.4" fill="#a7c9fc" opacity=".6"/><circle cx="315" cy="125" r="0.7" fill="#a7c9fc" opacity=".6"/><circle cx="146" cy="28" r="0.7" fill="#a7c9fc" opacity=".6"/><circle cx="479" cy="123" r="0.5" fill="#a7c9fc" opacity=".6"/><circle cx="94" cy="109" r="1.4" fill="#a7c9fc" opacity=".6"/><circle cx="452" cy="143" r="0.7" fill="#a7c9fc" opacity=".6"/><circle cx="436" cy="444" r="0.7" fill="#a7c9fc" opacity=".6"/><circle cx="320" cy="193" r="1.4" fill="#a7c9fc" opacity=".6"/><circle cx="327" cy="320" r="0.7" fill="#a7c9fc" opacity=".6"/><circle cx="505" cy="4" r="0.7" fill="#a7c9fc" opacity=".6"/><circle cx="222" cy="233" r="0.7" fill="#a7c9fc" opacity=".6"/><circle cx="514" cy="345" r="0.7" fill="#a7c9fc" opacity=".6"/><circle cx="14" cy="26" r="0.7" fill="#a7c9fc" opacity=".6"/><circle cx="436" cy="33" r="0.7" fill="#a7c9fc" opacity=".6"/><circle cx="255" cy="175" r="1.4" fill="#a7c9fc" opacity=".6"/><circle cx="156" cy="229" r="1.4" fill="#a7c9fc" opacity=".6"/><circle cx="353" cy="304" r="0.7" fill="#a7c9fc" opacity=".6"/><circle cx="51" cy="148" r="0.7" fill="#a7c9fc" opacity=".6"/><circle cx="105" cy="291" r="1.4" fill="#a7c9fc" opacity=".6"/><circle cx="291" cy="158" r="1.4" fill="#a7c9fc" opacity=".6"/><circle cx="317" cy="369" r="1.4" fill="#a7c9fc" opacity=".6"/><circle cx="23" cy="425" r="0.7" fill="#a7c9fc" opacity=".6"/><circle cx="387" cy="165" r="0.7" fill="#a7c9fc" opacity=".6"/><circle cx="259" cy="187" r="1.4" fill="#a7c9fc" opacity=".6"/><circle cx="108" cy="290" r="0.7" fill="#a7c9fc" opacity=".6"/><circle cx="481" cy="39" r="1.4" fill="#a7c9fc" opacity=".6"/><circle cx="261" cy="255" r="0.5" fill="#a7c9fc" opacity=".6"/><circle cx="494" cy="381" r="1.4" fill="#a7c9fc" opacity=".6"/><circle cx="448" cy="203" r="0.5" fill="#a7c9fc" opacity=".6"/><circle cx="460" cy="340" r="0.7" fill="#a7c9fc" opacity=".6"/><circle cx="462" cy="66" r="1.4" fill="#a7c9fc" opacity=".6"/><circle cx="132" cy="32" r="1.4" fill="#a7c9fc" opacity=".6"/><circle cx="80" cy="274" r="1.4" fill="#a7c9fc" opacity=".6"/><circle cx="463" cy="122" r="0.5" fill="#a7c9fc" opacity=".6"/><circle cx="174" cy="98" r="0.7" fill="#a7c9fc" opacity=".6"/><circle cx="15" cy="186" r="0.5" fill="#a7c9fc" opacity=".6"/><circle cx="12" cy="247" r="1.4" fill="#a7c9fc" opacity=".6"/><circle cx="144" cy="67" r="1.4" fill="#a7c9fc" opacity=".6"/><circle cx="159" cy="330" r="1.4" fill="#a7c9fc" opacity=".6"/><circle cx="10" cy="246" r="1.4" fill="#a7c9fc" opacity=".6"/><circle cx="5" cy="15" r="0.5" fill="#a7c9fc" opacity=".6"/><circle cx="380" cy="447" r="0.7" fill="#a7c9fc" opacity=".6"/><circle cx="111" cy="323" r="0.7" fill="#a7c9fc" opacity=".6"/><circle cx="269" cy="287" r="0.7" fill="#a7c9fc" opacity=".6"/><circle cx="19" cy="364" r="0.7" fill="#a7c9fc" opacity=".6"/><circle cx="372" cy="143" r="0.5" fill="#a7c9fc" opacity=".6"/><circle cx="461" cy="150" r="0.5" fill="#a7c9fc" opacity=".6"/><circle cx="61" cy="439" r="0.7" fill="#a7c9fc" opacity=".6"/><circle cx="396" cy="395" r="1.4" fill="#a7c9fc" opacity=".6"/><circle cx="301" cy="393" r="1.4" fill="#a7c9fc" opacity=".6"/><circle cx="56" cy="292" r="0.7" fill="#a7c9fc" opacity=".6"/><circle cx="236" cy="174" r="0.7" fill="#a7c9fc" opacity=".6"/><circle cx="443" cy="165" r="0.7" fill="#a7c9fc" opacity=".6"/><circle cx="212" cy="171" r="1.4" fill="#a7c9fc" opacity=".6"/><circle cx="504" cy="327" r="0.5" fill="#a7c9fc" opacity=".6"/><circle cx="271" cy="457" r="0.5" fill="#a7c9fc" opacity=".6"/><circle cx="467" cy="422" r="0.5" fill="#a7c9fc" opacity=".6"/><circle cx="408" cy="283" r="0.7" fill="#a7c9fc" opacity=".6"/><circle cx="114" cy="282" r="0.7" fill="#a7c9fc" opacity=".6"/><circle cx="454" cy="411" r="1.4" fill="#a7c9fc" opacity=".6"/><circle cx="308" cy="249" r="1.4" fill="#a7c9fc" opacity=".6"/><circle cx="439" cy="368" r="0.7" fill="#a7c9fc" opacity=".6"/><circle cx="282" cy="332" r="1.4" fill="#a7c9fc" opacity=".6"/><circle cx="68" cy="84" r="0.7" fill="#a7c9fc" opacity=".6"/><circle cx="401" cy="310" r="0.5" fill="#a7c9fc" opacity=".6"/><circle cx="2" cy="440" r="0.5" fill="#a7c9fc" opacity=".6"/><circle cx="94" cy="123" r="0.5" fill="#a7c9fc" opacity=".6"/><circle cx="432" cy="386" r="1.4" fill="#a7c9fc" opacity=".6"/><circle cx="94" cy="69" r="1.4" fill="#a7c9fc" opacity=".6"/><circle cx="170" cy="271" r="0.5" fill="#a7c9fc" opacity=".6"/><circle cx="187" cy="321" r="1.4" fill="#a7c9fc" opacity=".6"/><circle cx="228" cy="315" r="0.5" fill="#a7c9fc" opacity=".6"/><circle cx="202" cy="437" r="0.7" fill="#a7c9fc" opacity=".6"/><circle cx="359" cy="109" r="1.4" fill="#a7c9fc" opacity=".6"/><circle cx="496" cy="24" r="1.4" fill="#a7c9fc" opacity=".6"/><circle cx="190" cy="199" r="0.5" fill="#a7c9fc" opacity=".6"/><circle cx="413" cy="199" r="0.5" fill="#a7c9fc" opacity=".6"/><circle cx="282" cy="126" r="0.5" fill="#a7c9fc" opacity=".6"/><circle cx="469" cy="377" r="1.4" fill="#a7c9fc" opacity=".6"/><circle cx="492" cy="295" r="0.7" fill="#a7c9fc" opacity=".6"/><circle cx="101" cy="103" r="0.7" fill="#a7c9fc" opacity=".6"/><circle cx="205" cy="302" r="0.5" fill="#a7c9fc" opacity=".6"/><circle cx="252" cy="348" r="0.5" fill="#a7c9fc" opacity=".6"/><circle cx="299" cy="91" r="1.4" fill="#a7c9fc" opacity=".6"/><circle cx="336" cy="225" r="0.7" fill="#a7c9fc" opacity=".6"/><circle cx="370" cy="449" r="1.4" fill="#a7c9fc" opacity=".6"/><circle cx="504" cy="38" r="0.5" fill="#a7c9fc" opacity=".6"/><circle cx="182" cy="86" r="0.7" fill="#a7c9fc" opacity=".6"/><circle cx="334" cy="344" r="0.7" fill="#a7c9fc" opacity=".6"/><circle cx="377" cy="436" r="1.4" fill="#a7c9fc" opacity=".6"/><circle cx="306" cy="329" r="0.5" fill="#a7c9fc" opacity=".6"/><circle cx="315" cy="354" r="0.7" fill="#a7c9fc" opacity=".6"/><circle cx="37" cy="378" r="0.7" fill="#a7c9fc" opacity=".6"/><circle cx="8" cy="141" r="1.4" fill="#a7c9fc" opacity=".6"/><circle cx="284" cy="297" r="0.5" fill="#a7c9fc" opacity=".6"/><circle cx="439" cy="279" r="0.7" fill="#a7c9fc" opacity=".6"/><circle cx="203" cy="266" r="0.5" fill="#a7c9fc" opacity=".6"/><circle cx="18" cy="450" r="0.7" fill="#a7c9fc" opacity=".6"/><circle cx="195" cy="276" r="0.5" fill="#a7c9fc" opacity=".6"/><circle cx="488" cy="292" r="0.7" fill="#a7c9fc" opacity=".6"/><circle cx="487" cy="305" r="1.4" fill="#a7c9fc" opacity=".6"/><circle cx="2" cy="264" r="0.5" fill="#a7c9fc" opacity=".6"/><circle cx="459" cy="444" r="0.7" fill="#a7c9fc" opacity=".6"/><circle cx="238" cy="40" r="0.7" fill="#a7c9fc" opacity=".6"/><circle cx="380" cy="380" r="0.5" fill="#a7c9fc" opacity=".6"/><circle cx="334" cy="111" r="0.5" fill="#a7c9fc" opacity=".6"/><circle cx="105" cy="47" r="0.5" fill="#a7c9fc" opacity=".6"/><circle cx="83" cy="373" r="0.5" fill="#a7c9fc" opacity=".6"/><circle cx="208" cy="155" r="1.4" fill="#a7c9fc" opacity=".6"/><circle cx="390" cy="426" r="0.5" fill="#a7c9fc" opacity=".6"/><circle cx="253" cy="188" r="0.5" fill="#a7c9fc" opacity=".6"/><circle cx="493" cy="68" r="0.5" fill="#a7c9fc" opacity=".6"/><circle cx="24" cy="450" r="1.4" fill="#a7c9fc" opacity=".6"/><circle cx="146" cy="95" r="0.7" fill="#a7c9fc" opacity=".6"/><circle cx="436" cy="350" r="1.4" fill="#a7c9fc" opacity=".6"/><circle cx="255" cy="34" r="1.4" fill="#a7c9fc" opacity=".6"/><circle cx="88" cy="443" r="0.7" fill="#a7c9fc" opacity=".6"/><circle cx="211" cy="322" r="0.7" fill="#a7c9fc" opacity=".6"/><circle cx="76" cy="385" r="0.5" fill="#a7c9fc" opacity=".6"/><circle cx="172" cy="41" r="1.4" fill="#a7c9fc" opacity=".6"/><circle cx="365" cy="314" r="1.4" fill="#a7c9fc" opacity=".6"/><circle cx="172" cy="185" r="0.7" fill="#a7c9fc" opacity=".6"/><circle cx="372" cy="260" r="0.5" fill="#a7c9fc" opacity=".6"/><circle cx="461" cy="84" r="0.7" fill="#a7c9fc" opacity=".6"/><circle cx="504" cy="47" r="0.5" fill="#a7c9fc" opacity=".6"/><circle cx="67" cy="404" r="0.5" fill="#a7c9fc" opacity=".6"/><circle cx="226" cy="194" r="0.5" fill="#a7c9fc" opacity=".6"/><circle cx="155" cy="309" r="0.5" fill="#a7c9fc" opacity=".6"/><circle cx="78" cy="97" r="1.4" fill="#a7c9fc" opacity=".6"/><circle cx="229" cy="187" r="1.4" fill="#a7c9fc" opacity=".6"/><circle cx="185" cy="177" r="1.4" fill="#a7c9fc" opacity=".6"/><circle cx="272" cy="202" r="0.5" fill="#a7c9fc" opacity=".6"/><circle cx="293" cy="399" r="1.4" fill="#a7c9fc" opacity=".6"/><circle cx="199" cy="392" r="0.7" fill="#a7c9fc" opacity=".6"/><circle cx="439" cy="94" r="1.4" fill="#a7c9fc" opacity=".6"/><circle cx="156" cy="358" r="0.7" fill="#a7c9fc" opacity=".6"/><circle cx="422" cy="403" r="1.4" fill="#a7c9fc" opacity=".6"/><g transform="translate(260 230)" stroke="#9ebdff" stroke-width=".7" opacity=".55"><ellipse rx="198" ry="102" transform="rotate(0)"/><ellipse rx="198" ry="102" transform="rotate(30)"/><ellipse rx="198" ry="102" transform="rotate(60)"/><ellipse rx="198" ry="102" transform="rotate(90)"/><ellipse rx="198" ry="102" transform="rotate(120)"/><ellipse rx="198" ry="102" transform="rotate(150)"/><circle r="55" stroke-dasharray="3 6"/><circle r="112" stroke-dasharray="3 6"/><circle r="156" stroke-dasharray="3 6"/><circle r="218" stroke-dasharray="3 6"/></g><circle cx="260" cy="230" r="52" fill="#101d39" stroke="#93b6ee"/><path d="M260 188 Q260 230 298 230Q260 230 260 272Q260 230 222 230Q260 230 260 188Z" fill="#ffe19c"/></svg><button type="button" data-choice="decisions" aria-pressed="true" style="left:66.6%;top:17.4%"><span data-en="Decisions">决策判断</span></button><button type="button" data-choice="systems" aria-pressed="false" style="left:83.3%;top:50.0%"><span data-en="Systems">系统思维</span></button><button type="button" data-choice="business" aria-pressed="false" style="left:66.6%;top:82.6%"><span data-en="Business">职业与商业</span></button><button type="button" data-choice="people" aria-pressed="false" style="left:33.4%;top:82.6%"><span data-en="People">沟通与关系</span></button><button type="button" data-choice="balance" aria-pressed="false" style="left:16.7%;top:50.0%"><span data-en="Emotions">情绪与自洽</span></button><button type="button" data-choice="practice" aria-pressed="false" style="left:33.4%;top:17.4%"><span data-en="Practice">执行与成长</span></button></div></div></section>
+<details id="practice-note" class="bound">
+  <summary id="practice-open" aria-controls="practice-body">
+    <svg width="27" height="27" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" fill="none" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M13 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7M7 8h3M7 12h2m3 3 1-4 7-7a2 2 0 0 1 3 3l-7 7z"/></svg>
+    <span><strong id="practice-label" data-en="Decision log · Draft your own">写一份决策记录</strong><small id="practice-hint" data-en="Test an idea from the exercise">用刚才的练习检查自己的想法</small></span>
+    <span class="practice-toggle" aria-hidden="true"></span>
+  </summary>
+  <div id="practice-body">
+    <p id="practice-arrival" hidden></p>
+    <div class="practice-grid">
+      <div class="practice-fields">
+        <label for="note-left" id="note-left-label"></label>
+        <textarea id="note-left" maxlength="240" rows="2" autocomplete="off" aria-describedby="practice-privacy practice-feedback" required></textarea>
+        <label for="note-right" id="note-right-label"></label>
+        <textarea id="note-right" maxlength="240" rows="2" autocomplete="off" aria-describedby="practice-privacy practice-feedback" required></textarea>
+        <p id="practice-privacy" data-en="These drafts stay in this tab until you reload. Leave out names and confidential details.">草稿只在当前页保留，刷新后清空。请省略姓名和机密信息。</p>
+      </div>
+      <div class="practice-output">
+        <div class="practice-stamp"><span id="note-title"></span><span id="note-state"></span></div>
+        <p id="note-preview" dir="auto"></p>
+        <div class="practice-actions">
+          <button id="note-copy" type="button" data-en="Copy draft">复制成稿</button>
+          <button id="note-save" type="button" data-en="Save .txt">下载文本</button>
+        </div>
+      </div>
+    </div>
+    <p id="practice-feedback" role="status"></p>
+    <div class="practice-share">
+      <button id="note-share" type="button"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" fill="none" stroke-linecap="round"><path d="m9 15 6-6m-8 2-3 3a4.3 4.3 0 0 0 6 6l3-3m-2-10 3-3a4.3 4.3 0 0 1 6 6l-3 3"/></svg><span data-en="Copy blank exercise link">复制空白练习链接</span></button>
+      <p data-en="Only the topic and language travel with the link.">对方只会看到练习主题和语言，不会收到你的内容或金额。</p>
+    </div>
+    <details id="note-consult">
+      <summary id="note-consult-title"></summary>
+      <div class="practice-request">
+        <div>
+          <p id="note-scope"></p>
+          <p data-en="Optional paid service. Confirm scope, fee, timing and language with the mentor first. No outcomes are guaranteed.">自愿付费，服务范围、费用、时间和语言需与导师确认，不承诺结果。</p>
+          <a id="note-service" rel="noopener noreferrer" target="_blank" data-en="See coaching details in Chinese ↗">查看官网服务说明 ↗</a>
+        </div>
+        <div>
+          <label for="note-question" data-en="One question for the mentor">想请导师帮你判断什么？</label>
+          <textarea id="note-question" rows="2" maxlength="220" autocomplete="off" aria-describedby="note-boundary note-response"></textarea>
+          <label for="note-window" data-en="When would you like feedback?">希望何时收到建议？</label>
+          <select id="note-window" aria-describedby="note-response">
+            <option value="" data-en="Select a timeframe">请选择</option><option value="week" data-en="This week">本周</option><option value="month" data-en="This month">本月</option><option value="flex" data-en="Flexible">时间可商量</option>
+          </select>
+          <p id="note-boundary" data-en="Copy your question and timeframe only. Send it yourself to AIPMAndy on WeChat if you wish. Nothing is sent here.">只复制咨询问题和期望时间，不附练习内容。需要时请自行在微信发给 AIPMAndy。</p>
+          <div class="practice-actions">
+            <button type="button" id="note-pitch" data-en="Copy inquiry">复制咨询提纲</button>
+            <button type="button" id="note-id" data-en="Copy WeChat ID">复制微信号</button>
+          </div>
+          <p id="note-response" role="status"></p>
+        </div>
+      </div>
+    </details>
+  </div>
+</details>
 <aside id="support" aria-label="联系与项目" data-label-en="Author and project"><div class="bound">
  <div class="address"><a href="https://metaver.vip/services"><span data-en="Ask Andy">咨询 Andy</span></a><span><span data-en="WeChat">微信</span> AIPMAndy</span><button id="copy-handle" type="button"><span data-en="Copy ID">复制微信号</span></button></div>
  <div class="contacts">
@@ -287,6 +413,23 @@ html:lang(en) .work-original{display:none}
  </div>
  <small class="en-hint" id="en-hint" lang="en" hidden>Chinese originals open in a new tab. Close that tab to return to this exercise.</small>
 </div></aside>
+<section id="task-example" itemscope itemtype="https://schema.org/Question" aria-labelledby="task-question">
+<div class="answer-inner"><div>
+<h2 id="task-question" itemprop="name" data-en="How can I practise systems thinking after reading Thinking in Systems?">读完《系统之美》，怎样做一次系统思维练习？</h2>
+<div itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer">
+<p itemprop="text" data-en="The systems thinking filter returns seven entries. Open Thinking in Systems and sketch a feedback loop from everyday life. Mark a delay and a potential side effect.">只筛“系统思维”可找到 7 个条目。打开《系统之美》，画一个生活里的反馈回路，标出哪里会有延迟，以及可能出现的副作用。</p>
+<p class="answer-extra" data-en="This exercise was written for the guide. It does not quote the book or predict outcomes.">这是图鉴配套练习，不是原书引文或预测模型。</p>
+<p class="answer-extra" data-en="Pick one observable change and check it a week later.">选一个能观察的变化，一周后回来核对。</p>
+</div>
+<a href="#catalog" data-en="Find systems thinking entries">查找系统思维条目</a>
+<noscript><p class="answer-extra">互动工具需开启 JavaScript，也可直接按示例和来源核对结果。</p></noscript>
+</div><div class="answer-links">
+<strong  data-en="Verify the example">核对示例</strong>
+<a itemprop="citation" href="article.html#book-systems" data-en="Read the guide (中文)">系统之美条目</a>
+<a itemprop="citation" href="guides/reading-method.md" data-en="Markdown (中文)">阅读方法原文</a>
+<a itemprop="citation" href="data/catalog.json" data-en="Source data (JSON)">图鉴数据</a>
+<a href="agent-task.json" type="application/json" lang="en">For Agent · JSON</a>
+</div></div></section>
 <dialog id="manual" aria-labelledby="manual-title">
  <h2 id="manual-title" data-en="Select the text and copy it manually">请选中文字，手动复制</h2>
  <textarea id="manual-text" readonly aria-labelledby="manual-title"></textarea>
@@ -441,12 +584,134 @@ feat();render();
       url.searchParams.set('lang',t('zh','en'));
       copy(url.href, ()=>t('已复制公开链接，不含个人记录','Public link copied. Your records stay private.'),by('public-link'));
     };
+    let refreshPractice;
+    // Drafts are never persisted. Only the public exercise and language may enter a link.
+    function mountPractice(config) {
+      const box=by('practice-note'), fields=[by('note-left'),by('note-right')];
+      const labels=fields.map(el=>by(el.id+'-label'));
+      const drafts=new Map(), question=by('note-question'), when=by('note-window');
+      const money=[];
+      const topic=()=>choices.length?choices[active].dataset.choice:Object.keys(config.cases)[0];
+      const referred=params.get('from')==='exercise';
+      const invalidTopic=pick!==null && !choices.some(item=>item.dataset.choice===pick);
+      const eventName='freekit:practice';
+      const source=referred&&!invalidTopic?'exercise':document.referrer?'referral':'direct';
+      function signal(action) {
+        window.dispatchEvent(new CustomEvent(eventName,{detail:{guide:config.site,action,source}}));
+      }
+      let current='',ready=false,numberError=null;
+      const complete=new Set();
+      const result=by('note-preview'), feedback=by('practice-feedback'), response=by('note-response');
+      const output=(a,b)=>{
+        return labels[0].textContent+'\n'+a+'\n\n'+labels[1].textContent+'\n'+b;
+      };
+      function draw(){
+        const values=fields.map((el,j)=>el.value.trim()||'〔'+labels[j].textContent+'〕');
+        result.textContent=output(...values);
+        result.lang=root.lang;
+        ready=!numberError&&fields.every(el=>el.value.trim());
+        by('note-state').textContent=ready?t('已填好','Ready'):t('预览','Preview');
+        if(ready&&box.open&&!complete.has(current)){
+          complete.add(current);signal('draft_ready');
+        }
+      }
+      function sync(){
+        const next=topic(), recipe=config.cases[next];
+        if(current!==next){
+          if(current)drafts.set(current,fields.map(el=>el.value));
+          current=next;
+          fields.forEach((el,j)=>{el.value=drafts.get(next)?.[j]||'';el.removeAttribute('aria-invalid');});
+        }
+        by('practice-label').textContent=t(config.mode==='compare'?'整理'+recipe[0][0]:'写一份'+recipe[0][0],recipe[0][1]+' · Draft your own');
+        by('practice-hint').textContent=t(...config.purpose);
+        by('note-title').textContent=t(...recipe[0]);
+        labels.forEach((el,j)=>el.textContent=t(...recipe[j+1]));
+        by('note-consult-title').textContent=t('需要反馈？了解','Explore ')+t(...config.service[0]);
+        by('note-scope').textContent=t(...config.service[1]);
+        feedback.textContent=response.textContent='';
+        if(referred){
+          const welcome=by('practice-arrival');
+          welcome.hidden=false;
+          welcome.textContent=invalidTopic?t('原主题已变更，已打开默认练习。可在上方重新选择。','That topic has changed. This is the default exercise. You can choose another one above.'):t('你收到的是空白练习。填入自己的内容，即可复制或下载。','You’ve opened a blank exercise. Add your own details to copy or save a draft.');
+        }
+        draw();
+      }
+
+      const service=by('note-service');
+      service.href='https://metaver.vip/services#'+config.target;
+      service.addEventListener('click',()=>signal('service_open'));
+      box.addEventListener('toggle',()=>{if(box.open)signal('exercise_open');});
+      fields.concat(money).forEach(el=>el.addEventListener('input',()=>{
+        if(fields.includes(el)&&el.value.trim())el.removeAttribute('aria-invalid');
+        feedback.textContent='';
+        draw();
+      }));
+      function validate(){
+        draw();
+        fields.forEach(el=>el.setAttribute('aria-invalid',String(!el.value.trim())));
+        const missing=fields.find(el=>!el.value.trim());
+        if(!ready){
+          feedback.textContent=numberError?result.textContent:t('请补齐两项内容后再带走成稿。','Fill in both fields before copying or saving.');
+          (numberError||missing).focus();
+        }
+        return ready;
+      }
+      async function take(id,value,message,action,area=feedback){
+        const button=by(id);
+        if(button.hasAttribute('aria-busy'))return;
+        area.textContent=t('正在复制…','Copying…');
+        await copy(value,()=>message,button);
+        if(by('manual').open){
+          area.textContent=t('自动复制未获允许，请在弹窗中手动复制。','Clipboard unavailable. Select and copy the text manually.');
+        }else{
+          area.textContent=message;signal(action);
+        }
+      }
+      by('note-copy').onclick=()=>{if(validate())take('note-copy',result.textContent,t('成稿已复制，可粘贴后再编辑。','Draft copied. You can edit it after pasting.'),'draft_copied');};
+      by('note-save').onclick=()=>{
+        if(!validate())return;
+        try{
+          const a=document.createElement('a');
+          a.href=URL.createObjectURL(new Blob([result.textContent+'\n'],{type:'text/plain;charset=utf-8'}));
+          a.download=config.site+'-'+current+'.txt';
+          document.body.append(a);a.click();a.remove();
+          setTimeout(()=>URL.revokeObjectURL(a.href),30000);
+          feedback.textContent=t('已请求下载。若未保存，请复制成稿。','Download requested. You can copy the draft if it doesn’t save.');
+          signal('download_requested');
+        }catch{feedback.textContent=t('此处无法下载，请复制成稿。','Download unavailable. Copy the draft instead.');}
+      };
+      by('note-share').onclick=()=>{
+        const url=new URL(canonical);
+        if(choices.length)url.searchParams.set('topic',current);
+        url.searchParams.set('lang',t('zh','en'));
+        url.searchParams.set('from','exercise');url.hash='practice-note';
+        take('note-share',url.href,t('已复制空白练习链接，不含填写内容。','Blank exercise link copied. Your entries stay private.'),'blank_link_copied');
+      };
+      by('note-consult').addEventListener('toggle',e=>{if(e.target.open)signal('coaching_details');});
+      by('note-id').onclick=()=>take('note-id','AIPMAndy',t('已复制微信号 AIPMAndy。','Copied WeChat ID AIPMAndy.'),'wechat_copied',response);
+      [question,when].forEach(el=>el.addEventListener('input',()=>{el.removeAttribute('aria-invalid');response.textContent='';}));
+      by('note-pitch').onclick=()=>{
+        const empty=[question,when].find(el=>!el.value.trim());
+        if(empty){
+          response.textContent=empty===question?t('请写下想请教的具体问题。','Please add your question.'):t('请选择期望时间。','Choose a timeframe.');
+          empty.setAttribute('aria-invalid','true');empty.focus();return;
+        }
+        const pitch=t('Andy 你好，我想了解','Hi Andy, I’m interested in ')+t(...config.service[0])+t('。','. ')+
+          '\n'+question.value.trim()+'\n'+t('期望时间为','Preferred timing is ')+when.selectedOptions[0].textContent+
+          '\n'+t('请介绍服务方式、费用和可约时间。','Could you share the format, fee and availability?');
+        take('note-pitch',pitch,t('已复制，尚未发送。可自行粘贴到微信。','Copied, not sent. Paste into WeChat if you wish.'),'inquiry_copied',response);
+      };
+      if(location.hash==='#practice-note')box.open=true;
+      return sync;
+    }
+
     function choose(n) {
       active=(n + choices.length) % choices.length;
       all('a[href]').forEach(setReadingLink);
       choices.forEach((b,i) => b.setAttribute('aria-pressed', String(i===active)));
       all('#lead [data-panel]').forEach((p,i) => {p.hidden=i!==active;});
       update();
+      refreshPractice?.();
     }
     choices.forEach((b,i) => b.addEventListener('click', () => choose(i)));
     const change = node => node.dispatchEvent(new Event('change',{bubbles:true}));
@@ -859,7 +1124,7 @@ feat();render();
     window.guideTerm = s => english ? lookup(s) : s;
     function translateNode(node){
       const parent=node.parentElement;
-      if(!parent || parent.closest('script,style,textarea,svg,#lead,#mast,#support,#manual,.notice-pop,[data-en],[contenteditable]')) return;
+      if(!parent || parent.closest('script,style,textarea,svg,#lead,#mast,#support,#practice-note,#manual,.notice-pop,[data-en],[contenteditable]')) return;
       if(parent.closest('#jobRows td') && !parent.matches('option,button') && !parent.hasAttribute('colspan')) return;
       if(original.has(node)){
         const [zh,en]=original.get(node);
@@ -912,11 +1177,11 @@ feat();render();
         scope.querySelectorAll('a[href]').forEach(setReadingLink);
       }
       if(scope.nodeType===3) return translateNode(scope);
-      if(scope.nodeType!==1 || scope.matches('script,style,textarea,svg,#lead,#mast,#support,#manual,[data-en]'))return;
+      if(scope.nodeType!==1 || scope.matches('script,style,textarea,svg,#lead,#mast,#support,#practice-note,#manual,[data-en]'))return;
       const nodes=document.createTreeWalker(scope,NodeFilter.SHOW_TEXT);
       while(nodes.nextNode())translateNode(nodes.currentNode);
       for (const el of [scope,...scope.querySelectorAll('[placeholder],[aria-label]')]) {
-        if (el.closest('#lead,#mast,#support,#manual,[data-label-en]'))continue;
+        if (el.closest('#lead,#mast,#support,#practice-note,#manual,[data-label-en]'))continue;
         for(const attr of ['placeholder','aria-label']) {
           if (!el.hasAttribute(attr)) continue;
           const key='data-original-'+attr;
@@ -956,7 +1221,7 @@ feat();render();
       });
       by('en-hint').hidden=!english;
       if (choices.length) choose(active);
-      else update();
+      else { update(); refreshPractice(); }
       localizeReader(document.body);
     }
     locale.onclick = () => {
@@ -969,6 +1234,111 @@ feat();render();
       }
       applyLanguage();
     };
+    refreshPractice=mountPractice({
+      "cases": {
+        "decisions": [
+          [
+            "决策记录",
+            "Decision log"
+          ],
+          [
+            "我现在的判断",
+            "Current view"
+          ],
+          [
+            "什么证据会让我改主意",
+            "Evidence that would change my mind"
+          ]
+        ],
+        "systems": [
+          [
+            "反馈回路",
+            "Feedback loop"
+          ],
+          [
+            "反复出现的问题",
+            "Recurring problem"
+          ],
+          [
+            "干预多久后再看结果",
+            "Delay before checking the effect"
+          ]
+        ],
+        "business": [
+          [
+            "访谈问题",
+            "Interview prompt"
+          ],
+          [
+            "想了解的真实行为",
+            "Behaviour to explore"
+          ],
+          [
+            "追问上次经历的开放问题",
+            "Open question about the last time"
+          ]
+        ],
+        "people": [
+          [
+            "沟通演练",
+            "Conversation rehearsal"
+          ],
+          [
+            "观察到的事实",
+            "What I observed"
+          ],
+          [
+            "我想提出的具体请求",
+            "Specific request"
+          ]
+        ],
+        "balance": [
+          [
+            "情绪复盘",
+            "Reflection note"
+          ],
+          [
+            "真正发生的事",
+            "What happened"
+          ],
+          [
+            "我的解读与另一种解释",
+            "My reading and another explanation"
+          ]
+        ],
+        "practice": [
+          [
+            "执行计划",
+            "Follow-through plan"
+          ],
+          [
+            "今天能完成的最小动作",
+            "Smallest step today"
+          ],
+          [
+            "完成后会留下什么",
+            "Evidence of completion"
+          ]
+        ]
+      },
+      "site": "intj-growth-guide",
+      "purpose": [
+        "用刚才的练习检查自己的想法",
+        "Test an idea from the exercise"
+      ],
+      "service": [
+        [
+          "高管陪跑",
+          "Leadership coaching"
+        ],
+        [
+          "想确认晋升差距？可了解如何与导师梳理职责、证据和下一阶段目标。",
+          "Review responsibilities, promotion evidence and next steps with a mentor."
+        ]
+      ],
+      "target": "executive",
+      "mode": "record"
+    });
     applyLanguage();
   };
   // This script follows the catalog and its controls in the generated page.

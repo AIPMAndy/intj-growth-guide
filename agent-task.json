@@ -1,0 +1,59 @@
+{
+  "product": "intj-growth-guide",
+  "page": "https://aipmandy.github.io/intj-growth-guide/#task-example",
+  "tool": "https://aipmandy.github.io/intj-growth-guide/#catalog",
+  "mode": "Public read-only example. Read this file without executing code. The web tool uses JavaScript. Do not submit anything or provide personal information.",
+  "question": {
+    "zh-CN": "读完《系统之美》，怎样做一次系统思维练习？",
+    "en": "How can I practise systems thinking after reading Thinking in Systems?"
+  },
+  "answer": {
+    "zh-CN": "只筛“系统思维”可找到 7 个条目。打开《系统之美》，画一个生活里的反馈回路，标出哪里会有延迟，以及可能出现的副作用。",
+    "en": "The systems thinking filter returns seven entries. Open Thinking in Systems and sketch a feedback loop from everyday life. Mark a delay and a potential side effect."
+  },
+  "inputs": "选择“系统思维”，其余选项保持全部，搜索框为空。",
+  "example": {
+    "input": {
+      "#themeSelect": "系统思维"
+    },
+    "output": {
+      "matches": 7,
+      "total": 41,
+      "id": "book-systems",
+      "title": "系统之美",
+      "action": "画一个你生活里的反馈回路，标出延迟和可能的副作用。"
+    }
+  },
+  "result_selector": "#catalogGrid .work-card",
+  "method": "按 data/catalog.json 的 theme 筛选，定位 id 为 book-systems 的记录并读取 action。",
+  "if_invalid": {
+    "condition": "结果为空或目标书籍未出现",
+    "recovery": "重置类型、进度和关键词，再按能力维度筛选。"
+  },
+  "limits": {
+    "zh-CN": "这是图鉴配套练习，不是原书引文或预测模型。",
+    "en": "This exercise was written for the guide. It does not quote the book or predict outcomes."
+  },
+  "next": {
+    "zh-CN": "选一个能观察的变化，一周后回来核对。",
+    "en": "Pick one observable change and check it a week later."
+  },
+  "action": {
+    "zh-CN": "查找系统思维条目",
+    "en": "Find systems thinking entries"
+  },
+  "sources": [
+    {
+      "title": "系统之美条目",
+      "url": "https://aipmandy.github.io/intj-growth-guide/article.html#book-systems"
+    },
+    {
+      "title": "阅读方法原文",
+      "url": "https://aipmandy.github.io/intj-growth-guide/guides/reading-method.md"
+    },
+    {
+      "title": "图鉴数据",
+      "url": "https://aipmandy.github.io/intj-growth-guide/data/catalog.json"
+    }
+  ]
+}

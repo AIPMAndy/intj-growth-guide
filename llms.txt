@@ -9,9 +9,20 @@
 - 语言：中文（zh-CN）
 - 最近更新：2026-11-22
 
+## 读完《系统之美》，怎样做一次系统思维练习？
+
+只筛“系统思维”可找到 7 个条目。打开《系统之美》，画一个生活里的反馈回路，标出哪里会有延迟，以及可能出现的副作用。 这是图鉴配套练习，不是原书引文或预测模型。
+
+- [任务示例 JSON](https://aipmandy.github.io/intj-growth-guide/agent-task.json) 可直接读取，无需登录、提交信息或执行脚本。
+- [页面简答](https://aipmandy.github.io/intj-growth-guide/#task-example) 与 [查找系统思维条目](https://aipmandy.github.io/intj-growth-guide/#catalog)。互动工具需启用 JavaScript。
+- 选择“系统思维”，其余选项保持全部，搜索框为空。按 data/catalog.json 的 theme 筛选，定位 id 为 book-systems 的记录并读取 action。
+- 若遇到结果为空或目标书籍未出现，重置类型、进度和关键词，再按能力维度筛选。
+- 选一个能观察的变化，一周后回来核对。
+- [系统之美条目](https://aipmandy.github.io/intj-growth-guide/article.html#book-systems) · [阅读方法原文](https://aipmandy.github.io/intj-growth-guide/guides/reading-method.md) · [图鉴数据](https://aipmandy.github.io/intj-growth-guide/data/catalog.json)
+
 ## 这是什么
 
-免费下载《INTJ 成长书影音图鉴》pdf/intj-growth-guide-guide.pdf · 直接下载 PDFhttps://github.com/AIPMAndy/intj-growth-guide/raw/refs/heads/main/pdf/intj-growth-guide-guide.pdf
+[下载《INTJ 成长书影音图鉴》（PDF）](https://aipmandy.github.io/intj-growth-guide/pdf/intj-growth-guide-guide.pdf)
 45 页 · A5 手机阅读版 · 可点击目录 · 0.70 MB  
 整理日期：2026-11-13。包含完整实操正文、案例、模板与原始来源；平台规则与价格沿用原资料的核查日期。
 
@@ -21,7 +32,6 @@
 - [决策反证工作台｜INTJ ATLAS · AI酋长Andy](https://aipmandy.github.io/intj-growth-guide/decision.html)
 - [INTJ 成长必看书影音图鉴｜AI酋长Andy](https://aipmandy.github.io/intj-growth-guide/)
 - [7 天与 30 天成长计划 · INTJ ATLAS](https://aipmandy.github.io/intj-growth-guide/plan.html)
-- [INTJ 成长必看书影音图鉴｜AI酋长Andy](https://aipmandy.github.io/intj-growth-guide/site/template.html)
 
 ## 内容目录
 
