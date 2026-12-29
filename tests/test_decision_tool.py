@@ -47,7 +47,7 @@ class DecisionTests(unittest.TestCase):
         self.assertEqual(p.canonical, [URL])
         self.assertEqual(len(p.jsonld), 1)
         self.assertEqual(p.jsonld[0]["@type"], "WebApplication")
-        self.assertEqual(p.jsonld[0]["author"]["name"], "AI 酋长 Andy")
+        self.assertEqual(p.jsonld[0]["author"]["name"], "AI酋长Andy")
         self.assertEqual(p.jsonld[0]["publisher"]["url"], "https://www.a6no1.cn/")
         self.assertIn("2026-11-23", html)
         self.assertIn("role=\"status\"", html)

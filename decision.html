@@ -2,9 +2,9 @@
 <html lang="zh-CN"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>决策反证工作台｜INTJ ATLAS · AI 酋长 Andy</title>
+<title>决策反证工作台｜INTJ ATLAS · AI酋长Andy</title>
 <meta name="description" content="免费本机决策反证工作台：为两个备选方案逐项记录证据、主观评分和权重，计算透明的比较结果，形成可验证的下一步实验。记录只保存在浏览器，可安全导出 CSV，不预测人生结果。">
-<meta name="author" content="AI 酋长 Andy">
+<meta name="author" content="AI酋长Andy">
 <meta name="robots" content="index,follow">
 <meta name="theme-color" content="#171d26">
 <link rel="canonical" href="https://aipmandy.github.io/intj-growth-guide/decision.html">
@@ -15,7 +15,7 @@
 <meta property="og:url" content="https://aipmandy.github.io/intj-growth-guide/decision.html">
 <meta property="og:image" content="https://aipmandy.github.io/intj-growth-guide/assets/social-preview.png">
 <meta property="og:locale" content="zh_CN">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"INTJ 决策反证工作台","url":"https://aipmandy.github.io/intj-growth-guide/decision.html","description":"用户自行赋分的双方案决策矩阵与反证记录工具，结果仅为偏好比较，并非成功概率。","applicationCategory":"ProductivityApplication","operatingSystem":"Any","inLanguage":"zh-CN","isAccessibleForFree":true,"author":{"@type":"Person","name":"AI 酋长 Andy","url":"https://metaver.vip/"},"publisher":{"@type":"Organization","name":"星觉科技","url":"https://www.a6no1.cn/"},"dateModified":"2026-11-23"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"INTJ 决策反证工作台","url":"https://aipmandy.github.io/intj-growth-guide/decision.html","description":"用户自行赋分的双方案决策矩阵与反证记录工具，结果仅为偏好比较，并非成功概率。","applicationCategory":"ProductivityApplication","operatingSystem":"Any","inLanguage":"zh-CN","isAccessibleForFree":true,"author":{"@type":"Person","name":"AI酋长Andy","url":"https://metaver.vip/"},"publisher":{"@type":"Organization","name":"星觉科技","url":"https://www.a6no1.cn/"},"dateModified":"2026-11-23"}</script>
 <style>
 :root{color-scheme:light;--ink:#1d232b;--muted:#5d6773;--line:#dce0e2;--bg:#f6f6f4;--card:#fff;--accent:#6c5139}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}
@@ -53,9 +53,9 @@ footer{background:#1c2530;color:#eee;padding:34px 22px}footer>div{max-width:1040
 <p id="status" class="status" role="status" aria-live="polite"></p><div class="result" id="result" role="region" aria-label="比较结果" hidden></div>
 </form></section>
 <section aria-labelledby="records-title"><h2 id="records-title">03 / 本机决策档案</h2><div class="panel"><p class="muted">最多保存 30 条。你能随时删除或导出 CSV；数据只存储在当前浏览器，清除网站数据后无法恢复。关闭页面不自动上传。</p><div class="actions"><button class="btn" id="export" type="button">导出记录 CSV</button><button class="btn" id="clear" type="button">确认后清空全部</button></div><p id="historyStatus" class="status" role="status" aria-live="polite"></p><div id="records"></div></div></section>
-<section aria-labelledby="boundary-title"><h2 id="boundary-title">使用边界与复核来源</h2><div class="note"><p>这是一套主观多标准比较方法：按你设定的权重与分数计算加权比例。它不提供科学人格测评、录用/收入预测或医疗、法律、金融意见。评分接近时不要强行选择，先执行你写下的最小验证动作。</p><p>方法说明：<a href="docs/SOURCES.md">项目来源与局限</a> · <a href="https://github.com/AIPMAndy/intj-growth-guide" rel="noopener noreferrer" target="_blank">开放源代码与变更记录</a>。页面作者：AI 酋长 Andy；修改于 2026-11-23。外链须自行核对发布日期与适用情况。</p></div></section>
+<section aria-labelledby="boundary-title"><h2 id="boundary-title">使用边界与复核来源</h2><div class="note"><p>这是一套主观多标准比较方法：按你设定的权重与分数计算加权比例。它不提供科学人格测评、录用/收入预测或医疗、法律、金融意见。评分接近时不要强行选择，先执行你写下的最小验证动作。</p><p>方法说明：<a href="docs/SOURCES.md">项目来源与局限</a> · <a href="https://github.com/AIPMAndy/intj-growth-guide" rel="noopener noreferrer" target="_blank">开放源代码与变更记录</a>。页面作者：AI酋长Andy；修改于 2026-11-23。外链须自行核对发布日期与适用情况。</p></div></section>
 </main>
-<footer><div><strong>AI 酋长 Andy · 星觉科技</strong><p><button class="btn" type="button" id="copyWechat">复制微信 AIPMAndy</button> <span id="copyState" role="status" aria-live="polite"></span> · 免费内容不要求加微信。</p><p><a href="https://metaver.vip/" rel="noopener noreferrer" target="_blank">个人官网</a><a href="https://www.a6no1.cn/" rel="noopener noreferrer" target="_blank">公司官网</a><a href="https://metaver.vip/services" rel="noopener noreferrer" target="_blank">咨询与陪跑</a><a href="pdf/intj-growth-guide-guide.pdf">45 页 PDF</a></p></div></footer>
+<footer><div><strong>AI酋长Andy · 星觉科技</strong><p><button class="btn" type="button" id="copyWechat">复制微信 AIPMAndy</button> <span id="copyState" role="status" aria-live="polite"></span> · 免费内容不要求加微信。</p><p><a href="https://metaver.vip/" rel="noopener noreferrer" target="_blank">个人官网</a><a href="https://www.a6no1.cn/" rel="noopener noreferrer" target="_blank">公司官网</a><a href="https://metaver.vip/services" rel="noopener noreferrer" target="_blank">咨询与陪跑</a><a href="pdf/intj-growth-guide-guide.pdf">45 页 PDF</a></p></div></footer>
 <script defer src="decision.js"></script>
 <script>
 // Keep the original exercises and storage formats. Localize controls, never free text entered by readers.
@@ -110,8 +110,8 @@ footer{background:#1c2530;color:#eee;padding:34px 22px}footer>div{max-width:1040
     "方法说明：": "Method · ",
     "项目来源与局限": "Sources and limitations",
     "开放源代码与变更记录": "Code and changes",
-    "。页面作者：AI 酋长 Andy；修改于 2026-11-23。外链须自行核对发布日期与适用情况。": ". Andy · 23 November 2026. Check dates and applicability of linked sources.",
-    "AI 酋长 Andy · 星觉科技": "Andy · 星觉科技",
+    "。页面作者：AI酋长Andy；修改于 2026-11-23。外链须自行核对发布日期与适用情况。": ". Andy · 23 November 2026. Check dates and applicability of linked sources.",
+    "AI酋长Andy · 星觉科技": "Andy · 星觉科技",
     "复制微信 AIPMAndy": "Copy WeChat ID AIPMAndy",
     "· 免费内容不要求加微信。": "· No contact required.",
     "个人官网": "Personal site",

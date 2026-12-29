@@ -18,10 +18,10 @@
 ## 主要页面
 
 - [41 部作品完整攻略 · INTJ 成长必看书影音图鉴](https://aipmandy.github.io/intj-growth-guide/article.html)
-- [决策反证工作台｜INTJ ATLAS · AI 酋长 Andy](https://aipmandy.github.io/intj-growth-guide/decision.html)
-- [INTJ 成长必看书影音图鉴｜AI 酋长 Andy](https://aipmandy.github.io/intj-growth-guide/)
+- [决策反证工作台｜INTJ ATLAS · AI酋长Andy](https://aipmandy.github.io/intj-growth-guide/decision.html)
+- [INTJ 成长必看书影音图鉴｜AI酋长Andy](https://aipmandy.github.io/intj-growth-guide/)
 - [7 天与 30 天成长计划 · INTJ ATLAS](https://aipmandy.github.io/intj-growth-guide/plan.html)
-- [INTJ 成长必看书影音图鉴｜AI 酋长 Andy](https://aipmandy.github.io/intj-growth-guide/site/template.html)
+- [INTJ 成长必看书影音图鉴｜AI酋长Andy](https://aipmandy.github.io/intj-growth-guide/site/template.html)
 
 ## 内容目录
 

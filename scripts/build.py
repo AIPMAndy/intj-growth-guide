@@ -48,7 +48,7 @@ def structured_data(items: list[dict]) -> dict:
         "inLanguage": "zh-CN",
         "author": {
             "@type": "Person",
-            "name": "AI 酋长 Andy",
+            "name": "AI酋长Andy",
             "url": "https://metaver.vip/",
         },
         "isPartOf": {
